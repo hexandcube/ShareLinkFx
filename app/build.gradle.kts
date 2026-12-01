@@ -8,7 +8,9 @@ plugins {
 android {
     namespace = "com.hexandcube.sharelinkfx"
     compileSdk {
-        version = release(37)
+        version = release(37) {
+            minorApiLevel = 2
+        }
     }
 
     defaultConfig {
