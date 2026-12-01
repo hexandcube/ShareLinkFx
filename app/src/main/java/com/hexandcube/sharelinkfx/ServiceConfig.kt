@@ -34,7 +34,7 @@ object ServiceConfig {
         PlatformConfig(
             "tiktok",
             "TikTok",
-            listOf("tiktok.com", "www.tiktok.com"),
+            listOf("tiktok.com", "www.tiktok.com", "vm.tiktok.com"),
             "tnktok.com",
             listOf("tnktok.com")
         ),
